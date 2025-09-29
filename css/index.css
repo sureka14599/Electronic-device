@@ -1,0 +1,271 @@
+* {
+  font-family: "Afacad", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-custom {
+  background-color: #032B44;
+}
+
+.navbar-nav .nav-link {
+  color: #fff;
+  position: relative;
+  margin: 0 10px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #FFC857;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background-color: #FFC857;
+  transition: width 0.4s;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-brand img {
+  height: 70px;
+}
+
+.nav-icons a {
+  color: #fff;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-icons a:hover {
+  color: #FFC857 !important;
+  transform: scale(1.2);
+}
+
+.hero-section {
+  background: linear-gradient(to right, #f9f9f9, #e9e9e9);
+  position: relative;
+  overflow: hidden;
+  padding: 5px;
+  margin: 15px;
+}
+
+.contact {
+  color: #002f4b !important;
+}
+
+.line {
+  line-height: 1.9;
+}
+
+.date {
+  background: #032B44;
+  color: white;
+  padding: 6px 12px;
+  display: inline-block;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.tech {
+  color: #002f4b !important;
+
+}
+
+.dot-pattern {
+  width: 80px;
+  height: 100px;
+  background-image: radial-gradient(#002f4b 2px, transparent 2px);
+  background-size: 20px 20px;
+}
+
+.offer-strip {
+  background: #032B44;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+.title {
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  border-radius: 5px;
+}
+
+.service-box {
+  text-align: center;
+  padding: 15px;
+}
+
+.service-box i {
+  font-size: 40px;
+  color: #002b45;
+}
+
+.service-box h5 {
+  font-weight: bold;
+  color: #002b45;
+}
+
+.service-box p {
+  font-size: 14px;
+  color: #333;
+}
+
+.service-strip {
+  background: #f8f9fa;
+}
+
+.service-box {
+  display: flex;
+  gap: 15px;
+  color: #002b45;
+}
+
+.service-box i {
+  font-size: 40px;
+  color: #002b45;
+}
+
+.service-text h6 {
+  font-weight: 500;
+  margin: 0;
+  color: #1e0671;
+}
+
+.service-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #1e0671;
+}
+
+.exclusive-title {
+  text-align: center;
+  font-weight: bolder;
+  margin-bottom: 2rem;
+  font-size: 3rem;
+  color: #000;
+}
+
+.exclusive-section {
+  background-color: #02203c;
+  padding: 40px 0;
+}
+
+.product-card {
+  background: #02203c;
+  border-radius: 5px;
+  height: 100%;
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.newsletter-box {
+  max-width: 600px;
+  margin: 80px auto;
+}
+
+.newsletter-input {
+  display: flex;
+  box-shadow: 0 4px 8px rgba(4, 1, 1, 0.696);
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.newsletter-input input {
+  border: none;
+  padding: 12px 20px;
+  flex: 1;
+  outline: none;
+  font-size: 16px;
+}
+
+.newsletter-input button {
+  background-color: #f7c257;
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  color: #000;
+  border-radius: 0 30px 30px 0;
+  transition: 0.3s;
+}
+
+.newsletter-input button:hover {
+  background-color: #e0aa3e;
+}
+
+.footer-section {
+  position: relative;
+  background: url("../Images/earbuds.jpg") center center / contain no-repeat;
+  background-color: #174d7f;
+  background-blend-mode: multiply;
+  color: #fff;
+  padding: 30px 0 10px;
+  font-size: 20px;
+  filter: brightness(0.95);
+  overflow: hidden;
+}
+ 
+.footer-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+background: rgba(23, 77, 127, 0.4);
+  z-index: 0;
+}
+
+.footer-section * {
+  position: relative;
+  z-index: 1;
+}
+
+.footer-logo img {
+  max-width: 80px;
+}
+
+.social-icons a {
+  color: #fff;
+  margin-right: 12px;
+}
+.tiny-text {
+  font-size: 0.90rem; 
+}
+
+.social-icons a:hover {
+  color: #ffa02d !important;
+}
+
+.footer-bottom {
+  padding-top: 15px;
+  font-size: 14px;
+}

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech nova | Electronics & Gadgets</title>
+  <link rel="stylesheet" href="css/login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"></a>>
+      <img src="Images/nova logo.jpg" alt="Logo">
+      </a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+      
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav fw-bold fs-4">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-icons d-flex align-items-center">
+        <a href="cart.html" class="text-white me-3"><i class="bi bi-cart-plus fs-5"></i></a>
+        <a href="wishlist.html" class="text-white me-3"><i class="bi bi-heart fs-5"></i></a>
+  <a href="login.html"  class="bg-warning text-black text-decoration-none fs-4 px-3 py-1 rounded ms-5">Login</a>      </div>
+    </div>
+    </div>
+  </nav>
+  <br><br>
+
+  <div class="container my-4">
+    <div class="row login-container border rounded shadow p-5 bg-white">
+      <div class="col-md-6 login-form">
+        <form>
+          <input type="email" class="form-control border rounded shadow p-3" placeholder="Email"><br>
+          <input type="password" class="form-control border rounded shadow p-3" placeholder="Password"><br>
+<button type="submit" class="btn btn-warning w-100 mb-3 fs-4 fw-bold">Login</button><br><br>
+          
+          <div class="text-center mb-3 fs-3">
+            <a href="#" class="btn me-2 fs-3" data-bs-toggle="modal" data-bs-target="#signupModal">
+              Sign Up
+            </a> |
+            <a href="#" class="btn fs-3" data-bs-toggle="modal" data-bs-target="#forgotModal">
+              Forget Password
+            </a>
+          </div>
+
+          <div class="text-center">
+            <p class="d-inline-flex gap-1"> <button type="button" class="btn active" data-bs-toggle="button"
+                aria-pressed="true"><small><i class="bi bi-google me-2"></i>Continue With Google</small></button> </p>
+          </div>
+        </form>
+      </div>
+      <div class="col-md-6 product-section mt-auto "><img src="Images/cuisinart_waffle_maker.png" class="img-fluid me-4"
+          alt="Waffle Maker"></div>
+    </div>
+  </div>
+
+      <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="signupModalLabel">Sign Up</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">Name*</label>
+                  <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                </div>
+                <div class="mb-3">
+                  <label for="mobile" class="form-label">Mobile Number*</label>
+                  <input type="tel" class="form-control" id="mobile" placeholder="Enter your mobile number">
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email*</label>
+                  <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                </div>
+                <div class="mb-3">
+                  <label for="password" class="form-label">Password*</label>
+                  <input type="password" class="form-control" id="password" placeholder="Create a password">
+                </div>
+                <button type="submit" class="btn btn-warning w-100 mb-3">Sign Up</button>
+                <div class="text-center mb-3">
+                  <a href="login.html">Login</a> |
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#forgotModal" data-bs-dismiss="modal">Forget
+                    Password</a>
+                </div>
+                <div class="text-center">
+                  <button type="button" class="btn btn-outline-secondary w-100">
+                    <i class="bi bi-google me-2"></i>Continue With Google
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="forgotModal" tabindex="-1" aria-labelledby="forgotModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="forgotModalLabel">Reset Password</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email*</label>
+                  <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                </div>
+                <div class="mb-3">
+                  <label for="password" class="form-label">Password*</label>
+                  <input type="password" class="form-control" id="password" placeholder="Create a password">
+                </div>
+                <div class="text-center mb-3">
+                  <a href="login.html">Login</a> |
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#forgotModal" data-bs-dismiss="modal">Forget
+                    Password</a>
+                </div>
+                <div class="text-center">
+                  <button type="button" class="btn btn-outline-secondary w-100">
+                    <i class="bi bi-google me-2"></i>Continue With Google
+                  </button>
+                  </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br><br>
+
+ <div class="newsletter-box text-center">
+        <h2 class="box fw-bolder fs-2" style="color: #0d2d3c;">Weekly Newsletter</h2>
+        <p class="box fw-bold" style="color:  #6c757d;">Join Our Community And Never Miss An Update.</p>
+
+        <form class="newsletter-input">
+          <input type="email" placeholder="Enter mail id" required>
+          <button type="submit">Subscribe</button>
+        </form>
+</div>
+
+  <footer class="footer-section text-white py-4">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3 col-sm-6 footer-logo text-md-start">
+        <div class="text-center">
+          <img src="Images/nova logo.jpg" alt="Tech Nova Logo" class="mb-2">
+          <p class="tiny-text"><small>GADGETS REFINED QUALITY DEFINED</small></p>
+        </div>
+        </div>
+
+        <div class="col-md-2 col-sm-6 mb-4">
+          <h5 class="text-uppercase">Our Store</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Shipping & Delivery</a></li>
+            <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 col-sm-6 mb-4">
+          <h5 class="text-uppercase">Legal</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Terms & Condition</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Return & Exchange</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 col-sm-6 mb-4">
+          <h5 class="text-uppercase">Contact</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt"></i> 36, Ramakrishnapuram,<br>
+            <span class="ms-4">Thindugal-657 984</span>
+          </p>
+          <p class="mb-1"><i class="bi bi-telephone"></i> 89378 64789, 64784 56483</p>
+          <p><i class="bi bi-envelope"></i> technova@electronics.in</p>
+        </div>
+
+        <div class="col-md-2 col-sm-6 mb-1">
+          <h5 class="text-uppercase">Follow us</h5>
+          <div class="social-icons d-flex gap-3">
+            <a href="#" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-facebook fs-5"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-google fs-5"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom text-center  fs-5 mt-1 pt-1">
+        <small>Copyright &copy TECH NOVA. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
